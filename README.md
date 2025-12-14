@@ -1,6 +1,6 @@
 # 🌱 Lieafline
 
-**Lieafline** is a **gamified skill-tracking web app** that turns your learning journey into a dynamic, visual experience — like a growing tree of knowledge 🌳. Inspired by the balance of **growth** and **structure**, Lieafline helps you map out your skills, track your progress, and stay motivated like a boss.
+**Lieafline** is a **gamified skill-learning web app** that turns your learning journey into a dynamic, visual experience — like a growing tree of knowledge 🌳. Inspired by the balance of **growth** and **structure**, Lieafline helps you map out your skills, track your progress, and stay motivated like a boss.
 
 ---
 
